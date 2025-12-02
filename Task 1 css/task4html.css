@@ -1,0 +1,66 @@
+div
+{
+      background-color:rgb(234, 246, 255);  
+}
+P
+{
+    color:white;
+    background-color:rgb(9, 120, 199);
+    background-position: center;
+    font-style: normal;
+    font-size: 16px;
+    display: block;
+    text-align: center;
+}
+p strong
+{
+    font-size: 40px;
+}
+form
+{
+    overflow: auto;
+    width: auto;
+    height: 150px;
+}
+fieldset
+{
+    border: 2px solid rgb(9, 120, 199);
+    background-color:rgb(234, 246, 255);
+    height: auto;
+}
+/*
+.projectcontainer
+{
+    display: inline-block;
+    justify-content: center;
+    gap: 200px;
+    align-items: flex-start;
+    width: 50px;
+
+    
+}
+    */
+#html
+{
+    display: inline-block;
+    justify-content: center;
+    gap: 200px;
+    align-items: flex-start;
+    
+    
+}
+#css
+{   display: inline-block;
+    justify-content: center;
+    gap: 200px;
+    align-items: flex-start;
+
+    
+}
+#js
+{
+    display: inline-block;
+    justify-content: center;
+    gap: 200px;
+    align-items: flex-start;
+ }
